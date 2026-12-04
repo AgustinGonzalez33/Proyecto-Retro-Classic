@@ -1,0 +1,25 @@
+@use "../utilities/variables" as v;
+
+///CARRUSEL 
+#carouselExampleAutoplaying img {
+    border-radius: 12px;
+    height: 40vh;
+    width: 100%;
+}
+
+.container-fluid {
+    padding: 0px;
+}
+
+///ACORDEON 
+.accordion {
+    width: 100%;
+}
+
+.accordion-button {
+    color: v.$color-enlace;
+
+    &:hover {
+        color: v.$color-subtitulo;
+    }
+}

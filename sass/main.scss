@@ -1,0 +1,15 @@
+/* sass --watch sass/main.scss style/style.css */
+// partials
+
+@use "./base/reset";
+
+@use "./layout/header";
+@use "./layout/footer";
+
+@use "./pages/home";
+@use "./pages/faq";
+@use "./pages/contacto";
+@use "./pages/proyectos";
+@use "./pages/sobre-mi";
+@use "./components/bootstrap";
+@use "./layout/nav";

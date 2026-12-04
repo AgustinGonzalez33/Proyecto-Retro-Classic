@@ -1,0 +1,43 @@
+@use "../utilities/variables" as v;
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    color: v.$color-texto;
+    h1, h2, h3{
+        font-family: 'Press Start 2P', sans-serif;
+    }
+    h1{
+        color: v.$color-titulo;
+        font-size: 60px;
+        font-weight: 700;
+    }
+    h2{
+        color: v.$color-verde;
+        font-size: 36px;
+        font-weight: 500;
+    }
+    h3{
+        color: v.$color-subtitulo;
+        font-size: 24px;
+        font-weight: 350;
+    }
+    p {line-height: 1.5;
+    }
+    nav ul{
+    list-style: none;
+    }
+    a{
+        text-decoration: none;
+        color: v.$color-enlace;
+    }
+    img{
+    max-width: 100%;
+    height: auto;
+}
+}
