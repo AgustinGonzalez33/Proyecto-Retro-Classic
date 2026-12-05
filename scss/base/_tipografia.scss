@@ -1,16 +1,10 @@
 @use "../utilities/variables" as v;
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
 body{
-    font-family: 'Roboto', sans-serif;
-    color: v.$color-texto;
     h1, h2, h3{
-        font-family: 'Press Start 2P', sans-serif;
+        font-family: v.$fuente-titulos;
     }
     h1{
         color: v.$color-titulo;
@@ -29,15 +23,4 @@ body{
     }
     p {line-height: 1.5;
     }
-    nav ul{
-    list-style: none;
-    }
-    a{
-        text-decoration: none;
-        color: v.$color-enlace;
-    }
-    img{
-    max-width: 100%;
-    height: auto;
-}
 }

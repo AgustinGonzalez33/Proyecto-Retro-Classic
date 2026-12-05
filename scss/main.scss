@@ -1,15 +1,21 @@
-/* sass --watch sass/main.scss style/style.css */
+/* sass --watch scss/main.scss style/style.css */
 // partials
+//base
+@use "./base/tipografia";
+@use "./base/base";
 
-@use "./base/reset";
-
+//LAYOUT
 @use "./layout/header";
 @use "./layout/footer";
+@use "./layout/nav";
 
+//PAGES
 @use "./pages/home";
 @use "./pages/faq";
 @use "./pages/contacto";
 @use "./pages/proyectos";
 @use "./pages/sobre-mi";
+
+// COMPONENTS
 @use "./components/bootstrap";
-@use "./layout/nav";
+@use "./components/buttons";
