@@ -1,0 +1,12 @@
+@use "./variables" as v;
+
+@mixin mobile{
+    @media (min-width: 300px) and (max-width: 567px){
+        @content;
+    }
+}
+@mixin tablet{
+    @media (min-width: 568px) and (max-width: 991px){
+        @content;
+    }
+}

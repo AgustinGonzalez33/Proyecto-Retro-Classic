@@ -1,28 +1,78 @@
 @use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
 
-main{
-    .catalogo{
-    display: flex;
-    flex-direction: column;
-    padding: 20px;
-    align-items: center;
-        .catalogo-contenido{
+main {
+    .catalogo {
         display: flex;
         flex-direction: column;
-        gap: 20px;
         padding: 20px;
-            .catalogo-img{
+        align-items: center;
+
+        .catalogo-contenido {
             display: flex;
-            flex-direction:row;
-            justify-content: space-around;
+            flex-direction: column;
             gap: 20px;
             padding: 20px;
+
+            .catalogo-img {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-around;
+                gap: 20px;
+                padding: 20px;
+
+                @include m.mobile {
+                    flex-direction: column;
+                    align-items: center;
+
+                    img {
+                        width: 250px;
+                        height: auto;
+                        border-radius: 12px;
+                    }
+                }
             }
         }
-        img{
-        width: 300px;
-        height: auto;
-        border-radius: 12px;
+
+        img {
+            width: 300px;
+            height: auto;
+            border-radius: 12px;
+        }
+    }
+
+    @include m.mobile {
+        .catalogo {
+            h2 {
+                font-size: 1.3rem;
+                text-align: center;
+            }
+
+            h3 {
+                font-size: 1.2rem;
+                text-align: center;
+            }
+
+            p {
+                font-size: 1.2rem;
+                text-align: center;
+            }
+        }
+    }
+
+    @include m.tablet {
+        h1 {
+            font-size: 3rem;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+        }
+
+        .catalogo img {
+            width: 28vw;
+            height: auto;
         }
     }
 }

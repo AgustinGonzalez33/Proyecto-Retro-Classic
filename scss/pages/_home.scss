@@ -1,4 +1,5 @@
 @use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
 
 main {
     #carouselExampleAutoplaying img {
@@ -89,6 +90,72 @@ main {
 
         .img-tienda1 {
             grid-column: 2/3;
+        }
+    }
+
+    @include m.mobile {
+        h1 {
+            font-size: 2rem;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 1rem;
+            text-align: center;
+        }
+
+        .img-consola {
+            display: none;
+        }
+
+        .grid1 {
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .tienda-section {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+
+            .img-tienda1,
+            .img-tienda2 {
+                width: 300px;
+                height: auto;
+            }
+        }
+    }
+
+    @include m.tablet {
+        .grid1 {
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            align-items: center;
+            text-align: center;
+        }
+
+        .tienda-section {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+
+            .img-tienda1,.img-tienda2{
+                height: 350px;
+                width: auto;
+            }
+            .title3{
+            text-align: center;
+            font-size: 1.5rem;
+            }
         }
     }
 }

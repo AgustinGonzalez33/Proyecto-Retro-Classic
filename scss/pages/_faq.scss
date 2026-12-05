@@ -1,4 +1,5 @@
 @use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
 
 main {
     .faq {
@@ -26,9 +27,11 @@ main {
                 width: 600px;
                 height: 600px;
                 border-radius: 12px;
+                @include m.mobile {
+                    width: 100%;
+                    height: auto;
+                }
             }
         }
     }
 }
-
-// Los estilos del acordeón están en components/_bootstrap.scss
