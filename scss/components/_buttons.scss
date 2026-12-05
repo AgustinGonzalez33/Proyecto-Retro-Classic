@@ -1,0 +1,11 @@
+@use "../utilities/variables" as v;
+
+.boton{
+    background-color: v.$color-fondo-claro;
+    color: v.$color-texto;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: flex-start;
+    border: 5px solid v.$color-borde-boton;
+}

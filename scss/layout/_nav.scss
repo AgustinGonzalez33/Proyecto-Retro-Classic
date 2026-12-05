@@ -1,0 +1,24 @@
+@use "../utilities/variables" as v;
+
+.navbar-nav {
+    padding: 10px;
+    justify-content: end;
+    align-items: end;
+
+    .nav-link.active {
+        color: v.$color-enlace;
+        font-weight: 900;
+    }
+}
+
+.nav-link {
+    color: v.$color-texto;
+
+    &:active {
+        transform: scale(0.95);
+    }
+
+    &:hover {
+        color: v.$color-titulo;
+    }
+}

@@ -1,0 +1,26 @@
+@use "../utilities/variables" as v;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: v.$fuente-texto;
+    color: v.$color-texto;
+}
+
+    nav ul {
+        list-style: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: v.$color-enlace;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }

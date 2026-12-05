@@ -1,0 +1,15 @@
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.header {
+    background-color: v.$color-fondo-claro;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.logo-header {
+    width: 20vw;
+    height: auto;
+    @include m.mobile { width: 25vw; }
+    @include m.tablet { width: 25vw; }
+}
